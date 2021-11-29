@@ -1,3 +1,3 @@
-Welcome to the Playtron wiki documentation!
+Welcome to Playtron's wiki documentation!
 
-Here you will find the answers to your questions.
+Here you will find all you need to get a start with Playtron.
