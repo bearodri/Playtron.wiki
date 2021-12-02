@@ -18,8 +18,6 @@ Remember: the adaptor will depend on the type or brand of your device.
 
 ![Infographic](https://raw.githubusercontent.com/bearodri/Playtron/main/Connect%20(1).png)
 
-Please note: The only compatible Android devices are the ones running version 6.0 (Marshmallow) or later.  
-
 ## What music-making apps work with Playtron?
 
 These are the free apps we recommend: 
