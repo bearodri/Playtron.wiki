@@ -10,16 +10,13 @@ You will need the following:
 * USB cable
 * Your Playtron 
 * Your device
-
 ![Devices](https://github.com/bearodri/Playtron/blob/main/howtoconnectPlaytrontodevices.jpeg)
 
 Remember: the adaptor will depend on the type or brand of your device.
 
 ## Steps
 
-1. Connect your USB cable to your Playtron.
-2. Connect your adaptor to the other end of the USB cable.
-3. Connect the adaptor to your device.
+![Infographic](https://raw.githubusercontent.com/bearodri/Playtron/main/Connect%20(1).png)
 
 Please note: The only compatible Android devices are the ones running version 6.0 (Marshmallow) or later.  
 
