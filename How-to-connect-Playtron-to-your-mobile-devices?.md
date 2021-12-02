@@ -2,9 +2,7 @@
 
 Playtron uses a USB cable to connect to other devices.
 
-## Prerequisites
-
-You will need the following:
+## You will need the following:
 
 * USB adaptor
 * USB cable
@@ -25,6 +23,8 @@ These are the free apps we recommend:
 * Sample Tank ([iOs](https://www.ikmultimedia.com/products/sampletankios/)) 
 * Garage Band ([iOs](https://apps.apple.com/fr/app/garageband/id408709785))
 * Perfect Piano ([iOs ](https://apps.apple.com/fr/app/perfect-piano/id942937409), [Android](https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano&hl=fr&gl=US))
+
+These are the paying apps we recommend:
 
 
 
