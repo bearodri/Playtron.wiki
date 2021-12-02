@@ -2,7 +2,7 @@
 
 Playtron uses a USB cable to connect to other devices.
 
-## You will need the following:
+## What do need
 
 * USB adaptor
 * USB cable
