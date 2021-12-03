@@ -20,14 +20,14 @@ Remember: the adaptor will depend on the type or brand of your device.
 
 These are the free apps we recommend: 
 
-* Sample Tank ([iOs](https://www.ikmultimedia.com/products/sampletankios/)) 
-* Garage Band ([iOs](https://apps.apple.com/fr/app/garageband/id408709785))
+* [Sample Tank](https://www.ikmultimedia.com/products/sampletankios/) (iOs)
+* [Garage Band](https://apps.apple.com/fr/app/garageband/id408709785) (iOs)
 * Perfect Piano ([iOs ](https://apps.apple.com/fr/app/perfect-piano/id942937409), [Android](https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano&hl=fr&gl=US))
 
 These are the paying apps we recommend:
 
-* Koala Sample
-* 
+* [Koala Sampler](https://www.koalasampler.com/) (iOs & Android)
+* [Minimoog Model D] (https://apps.apple.com/us/app/minimoog-model-d/id1339418001?ls=1) (iOs)
 
 
 
