@@ -27,7 +27,7 @@ These are the free apps we recommend:
 These are the paying apps we recommend:
 
 * [Koala Sampler](https://www.koalasampler.com/) (iOs & Android)
-* [Minimoog Model D] (https://apps.apple.com/us/app/minimoog-model-d/id1339418001?ls=1) (iOs)
+* [Minimoog Model D](https://apps.apple.com/us/app/minimoog-model-d/id1339418001?ls=1) (iOs)
 
 
 
