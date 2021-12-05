@@ -39,3 +39,5 @@ To do so press any of the keys showed in the image below. Colorful patterns will
 		<img src="https://img.youtube.com/vi/OMZyHzc5KTg/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
+
+If you experience any issue please contact us at support@playtronica.com
