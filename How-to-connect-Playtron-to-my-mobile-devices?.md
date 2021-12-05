@@ -1,4 +1,4 @@
-# Connect to your mobile phone or tablet
+# Connect Playtron to your mobile phone or tablet
 
 Playtron uses a USB cable to connect to other devices.
 
