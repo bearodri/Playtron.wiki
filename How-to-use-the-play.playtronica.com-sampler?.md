@@ -2,7 +2,7 @@
 
 If you just got your Playtron and don't know much about music software don't worry!
 
-Playtronica created an accessible [online synthesizer collection](https://play.playtronica.com/) so everyone can start making music within seconds.
+Playtronica created an accessible [online synthesizer collection](https://play.playtronica.com/) so anyone can start making music within minutes.
 
 # Prerequisites
 
@@ -12,18 +12,25 @@ If you don't use Google Chrome, you can install it [here.](https://www.google.co
 
 # Steps 
 
-1. Go to [play.playtronica.com](https://play.playtronica.com/) using Chrome.
-2. Make sure the sound on your computer is on.
-3. Press any of the keys showed in the image below. Colorful patterns will appear on the screen.
-
-![Keys](https://github.com/bearodri/Playtron/blob/main/KEYS%20FOR%20PLAY.PLAYTRONICA.COM.png)
-![Patterns](https://github.com/bearodri/Playtron/blob/main/playtronica-sampler.gif)
-
-4. On the top of [play.playtronica.com](https://play.playtronica.com/) you have two dropdown menus: Modern and Classics. There you can select the sound of your instrument. Most of these sound packs are filled with 4 groups of sounds: drums, bass, keys and effects. Some of these sound packs have looped drum beats. To start these loops push the space key of your keyboard and have fun jamming along. 
+1. Go to [play.playtronica.com](https://play.playtronica.com/) using Chrome. Make sure the sound on your computer is on.
+2. On the top of [play.playtronica.com](https://play.playtronica.com/) you have two dropdown menus: Modern and Classics. There you can select the sound of your instrument. Most of these sound packs are filled with 4 groups of sounds: drums, bass, keys and effects.
 
 <div align="center"> 
  <img src="https://github.com/bearodri/Playtron/blob/main/menu_sampler.png" style="width:100%;">
 </div>
 
-5. To use these sounds with Playtron simply connect Playtron to your computer with the USB cable.
+3. Connect Playtron to your computer using the USB cable and start making music!
+
+# Using play.playtronica.com with only your computer 
+
+You can also play with play.playtronica.com by only using your computer keyboard. 
+
+To do so please follow these steps:
+
+1. Press any of the keys showed in the image below. Colorful patterns will appear on the screen.
+
+![Keys](https://github.com/bearodri/Playtron/blob/main/KEYS%20FOR%20PLAY.PLAYTRONICA.COM.png)
+![Patterns](https://github.com/bearodri/Playtron/blob/main/playtronica-sampler.gif)
+
+2. Some of these sound packs have looped drum beats. Push the space key of your keyboard to start them.
 
