@@ -10,7 +10,9 @@ With Playtron you have the possibility to connect to up to 16 objects! To see wh
 
 Playtron can be used as a [MIDI Controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F) - MIDI: Musical Instrument Digital Interface - which can be connected to musical software or using online synthesizers. 
 
-It's an electronic instrument suitable for beginners to experts!
+It's an electronic instrument suitable for beginners to experts, children to adults!
+
+
 
 ## What's included?
 
