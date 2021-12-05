@@ -6,7 +6,7 @@ Conductive materials and objects have the ability to carry electricity and to cr
 
 With Playtron you have the possibility to connect to up to 16 objects! 
 
-To see what objects you can use to create music with click here.
+To see what objects you can use to create music with click [here](https://github.com/bearodri/Playtron/wiki/How-to-use-the-play.playtronica.com-sampler%3F).
 
 Playtron can be used as a [MIDI Controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F) - MIDI: Musical Instrument Digital Interface - which can be connected to musical software or using online synthesizers. 
 
