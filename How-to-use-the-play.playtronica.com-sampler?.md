@@ -14,5 +14,9 @@ If you don't use Google Chrome, you can install it [here.](https://www.google.co
 
 1. Go to [play.playtronica.com](https://play.playtronica.com/) using Chrome.
 2. Make sure the sound on your computer is on.
-3. Press any on the keys showed in the image below:
+3. Press any of the keys showed in the image below. Colorful patterns will appear on the screen.
 
+![Keys](https://github.com/bearodri/Playtron/blob/main/KEYS%20FOR%20PLAY.PLAYTRONICA.COM.png)
+![Patterns](https://github.com/bearodri/Playtron/blob/main/playtronica-sampler.gif)
+
+4.
