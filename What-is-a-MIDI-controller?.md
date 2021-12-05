@@ -10,4 +10,4 @@ It works by sending MIDI data (Musical Instrument Digital Interface) to a comput
 
 Have you ever seen keyboard players using a laptop on stage? They’ve likely got a regular keyboard to play on, and a MIDI keyboard that lets them create and sample a ton of sounds.
 
-![Playtron](https://github.com/bearodri/Playtron/blob/main/playtronica-playtron-midi-controller-audio-device-connect-electronic-instrument_600x.jpeg)
+![Playtron]()
