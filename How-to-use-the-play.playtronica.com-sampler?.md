@@ -19,7 +19,7 @@ If you don't use Google Chrome, you can install it [here.](https://www.google.co
 ![Keys](https://github.com/bearodri/Playtron/blob/main/KEYS%20FOR%20PLAY.PLAYTRONICA.COM.png)
 ![Patterns](https://github.com/bearodri/Playtron/blob/main/playtronica-sampler.gif)
 
-4. On the top of play.playtronica.com you have two dropdown menus: Modern and Classics. There you can select the sound of your instrument. Most of these sound packs are filled with 4 groups of sounds: drums, bass, keys and effects. Some of these sound packs have looped drum beats. To start these loops push the space key of your keyboard and have fun jamming along. 
+4. On the top of [play.playtronica.com](https://play.playtronica.com/) you have two dropdown menus: Modern and Classics. There you can select the sound of your instrument. Most of these sound packs are filled with 4 groups of sounds: drums, bass, keys and effects. Some of these sound packs have looped drum beats. To start these loops push the space key of your keyboard and have fun jamming along. 
 
 <div align="center"> 
  <img src="https://github.com/bearodri/Playtron/blob/main/menu_sampler.png" style="width:100%;">
