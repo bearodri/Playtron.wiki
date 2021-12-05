@@ -10,7 +10,7 @@ Playtronica created an accessible [online synthesizer collection](https://play.p
 
 If you don't use Google Chrome, you can install it [here.](https://www.google.com/chrome/)
 
-# Steps 
+# Steps
 
 1. Go to [play.playtronica.com](https://play.playtronica.com/) using Chrome. Make sure the sound on your computer is on.
 2. On the top of [play.playtronica.com](https://play.playtronica.com/) you have two dropdown menus: Modern and Classics. There you can select the sound of your instrument. Most of these sound packs are filled with 4 groups of sounds: drums, bass, keys and effects.
@@ -23,7 +23,7 @@ If you don't use Google Chrome, you can install it [here.](https://www.google.co
 
 4. Some of the sound packs have looped drum beats. To start them push the space key. You can now start making music!
 
-# Using play.playtronica.com with only your computer 
+## Using play.playtronica.com with only your computer 
 
 You can also play with play.playtronica.com by only using your computer keyboard. 
 
@@ -32,6 +32,6 @@ To do so press any of the keys showed in the image below. Colorful patterns will
 ![Keys](https://github.com/bearodri/Playtron/blob/main/KEYS%20FOR%20PLAY.PLAYTRONICA.COM.png)
 ![Patterns](https://github.com/bearodri/Playtron/blob/main/playtronica-sampler.gif)
 
-
+### Video tutorial
 
 
