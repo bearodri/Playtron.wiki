@@ -32,6 +32,10 @@ To do so press any of the keys showed in the image below. Colorful patterns will
 ![Keys](https://github.com/bearodri/Playtron/blob/main/KEYS%20FOR%20PLAY.PLAYTRONICA.COM.png)
 ![Patterns](https://github.com/bearodri/Playtron/blob/main/playtronica-sampler.gif)
 
-### Video tutorial
+### Video tutorial: How to pick a sound 
 
-
+<div align="left"> 
+	<a href="https://www.youtube.com/watch?v=OMZyHzc5KTg"> 
+		<img src="https://img.youtube.com/vi/OMZyHzc5KTg/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
