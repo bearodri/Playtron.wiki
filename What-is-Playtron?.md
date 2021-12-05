@@ -10,9 +10,9 @@ Playtron can be used as a [MIDI Controller](https://github.com/bearodri/Playtron
 
 It's an electronic instrument suitable for beginners to experts, children to adults!
 
-<img src="https://github.com/bearodri/Playtron/blob/main/playtronica-playtron-midi-controller_1000x700.gif" width="500" height="350">
+<img src="https://github.com/bearodri/Playtron/blob/main/PlaytronGirl.jpeg" width="700" height="350">
 
-* Here is a video introduction to Playtron:
+### Here is a video introduction to Playtron:
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=Ef_kdYOOS1o"> 
