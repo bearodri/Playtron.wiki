@@ -12,7 +12,7 @@ It's an electronic instrument suitable for beginners to experts, children to adu
 
 <img src="https://github.com/bearodri/Playtron/blob/main/PlaytronGirl.jpeg" width="700" height="350">
 
-### Here is a video introduction to Playtron:
+### Video introduction to Playtron
 
 <div align="left"> 
 	<a href="https://www.youtube.com/watch?v=Ef_kdYOOS1o"> 
