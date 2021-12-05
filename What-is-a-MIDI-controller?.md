@@ -2,7 +2,7 @@
 
 MIDI turns a musical action, like pressing a piano key, into computer code that can be read by other systems. 
 
-In other words, it's a simple way to sequence music and play virtual instruments on your devices.
+In other words, it's a simple way to play virtual instruments on your devices.
 
 It works by sending MIDI data (Musical Instrument Digital Interface) to a computer or synthesizer, which then interprets the signal and spits out a sound. 
 
