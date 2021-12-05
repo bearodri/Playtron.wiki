@@ -12,7 +12,7 @@ Playtron can be used as a [MIDI Controller](https://github.com/bearodri/Playtron
 
 It's an electronic instrument suitable for beginners to experts!
 
-## What is included:
+## What's included?
 
 * Playtron MIDI Controller
 * USB cable plus 18x alligator clips for objects
