@@ -24,7 +24,7 @@ These are the free apps we recommend:
 * [Garage Band](https://apps.apple.com/fr/app/garageband/id408709785) (iOs)
 * Perfect Piano ([iOs ](https://apps.apple.com/fr/app/perfect-piano/id942937409), [Android](https://play.google.com/store/apps/details?id=com.gamestar.perfectpiano&hl=fr&gl=US))
 
-These are the paying apps we recommend:
+And these are the paying apps we recommend:
 
 * [Koala Sampler](https://www.koalasampler.com/) (iOs & Android)
 * [Minimoog Model D](https://apps.apple.com/us/app/minimoog-model-d/id1339418001?ls=1) (iOs)
