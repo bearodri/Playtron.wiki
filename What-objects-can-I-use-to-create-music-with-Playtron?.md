@@ -2,7 +2,9 @@
 
 Playtron is a [MIDI controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F) that uses conductivity to create sound. 
 
-By connecting one cable to yourself and another to a conductive object or material, you create a harmless electric circuit. Closing the electric circuit is what causes a sound.
+By connecting one cable to yourself and another to a conductive object or material, you create a harmless electric circuit. 
+
+Closing the electric circuit results in an output energy, which in this case is sound.
 
 Here's an example of what a closed circuit between two people and some objects would look like:
 
