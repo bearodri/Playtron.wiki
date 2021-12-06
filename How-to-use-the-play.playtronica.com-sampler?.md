@@ -39,3 +39,9 @@ To do so press any of the keys showed in the image below. Colorful patterns will
 		<img src="https://img.youtube.com/vi/OMZyHzc5KTg/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
+
+# What's next
+* [What is Playtron?](https://github.com/bearodri/Playtron/wiki/What-is-Playtron%3F)
+* [How does Playtron work?](https://github.com/bearodri/Playtron/wiki/How-does-Playtron-work%3F)
+* [How to connect Playtron to my mobile devices?](https://github.com/bearodri/Playtron/wiki/How-to-connect-Playtron-to-my-mobile-devices%3F)
+* [How to use Playtron with Garage Band?](https://github.com/bearodri/Playtron/wiki/How-to-use-Playtron-with-Garage-Band%3F)
