@@ -29,3 +29,7 @@ If you just received your Playtron, and perhaps don’t know much about music so
 To learn how to use our online synth collection [click here.](https://github.com/bearodri/Playtron/wiki/How-to-use-the-play.playtronica.com-sampler%3F)
 
 <img src="https://github.com/bearodri/Playtron/blob/main/playtronica-playtron-midi-controller_1000x700.gif" width="500" height="350">
+
+# What's next?
+* [What is Playtron?](https://github.com/bearodri/Playtron/wiki/What-is-Playtron%3F)
+* How does Playtron work?
