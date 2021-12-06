@@ -10,6 +10,8 @@ They’ve likely got a regular keyboard to play on, and a MIDI keyboard that let
 
 # How does MIDI work?
 
+Here's an example on how a MIDI keyboard works in order to better understand the way music is created with MIDI:
+
 ![Infographic_MIDI](https://github.com/bearodri/Playtron/blob/main/How%20does%20a%20MIDI%20controller%20work%20(1).png)
 
 # What is a MIDI controller?
