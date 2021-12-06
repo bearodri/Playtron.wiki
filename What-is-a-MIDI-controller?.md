@@ -18,7 +18,7 @@ Here's an example on how a MIDI keyboard works in order to better understand the
 
 [Playtron](https://github.com/bearodri/Playtron/wiki/What-is-Playtron%3F) is what we call a MIDI controller. It allows you to play music by using conductive objects like fruits, liquids or metals. 
 
-To learn more about what objects can be used to create music with Playtron [click here.](https://github.com/bearodri/Playtron/wiki/What-objects-can-I-use-to-create-music-with-Playtron%3F)
+To learn more about what objects can be used to create music with Playtron [click here.](https://github.com/bearodri/Playtron/wiki/How-does-Playtron-work%3F#what-objects-can-i-use-to-create-music-with-playtron)
 
 Please note that a MIDI controller doesn't generate sound or audio by itself. 
 
