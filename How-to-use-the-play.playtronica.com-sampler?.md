@@ -6,7 +6,7 @@ Playtronica created an accessible [online synthesizer collection](https://play.p
 
 # Prerequisites
 
-* Installing the Chrome browser. 
+* Installing the Chrome browser in your computer. 
 
 If you don't use Google Chrome, you can install it [here.](https://www.google.com/chrome/)
 
