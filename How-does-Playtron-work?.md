@@ -48,7 +48,7 @@ You can create a closed electrical circuit with Playtron by:
 
 * **Plants** and more..
 
-## Live performance using Playtron
+## Video: live performance using Playtron
 
 <div> 
 	<a href="https://www.youtube.com/watch?v=fcjwLiiOA-U"> 
