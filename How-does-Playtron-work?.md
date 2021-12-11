@@ -23,19 +23,19 @@ For a light bulb to light up it needs to be connected to the battery in both end
 
 ![Closed circuit](https://github.com/bearodri/Playtron/blob/main/battery.png)
 
+**Important:** the 16 inputs in Playtron are positive and the two “ground” pins are negative.
+
+<img src="https://github.com/bearodri/Playtron/blob/main/playtron_grounds.jpeg" width="400" height="200">
+
 # How to create a closed circuit with Playtron?
-
-<img src="https://github.com/bearodri/Playtron/blob/main/playtron_grounds.jpeg" width="500" height="300">
-
-With Playtron, the 16 inputs are positive, and the two “ground” pins are negative.
 
 You can create a closed electrical circuit with Playtron by:
 
-* Staying connected to it with a cable and touch another material or object, which is itself connected to it with another cable.
+* Staying connected to it with a cable and touch another material or object, which is itself connected to Playtron with another cable.
 
 ![Example Graphic](https://github.com/bearodri/Playtron/blob/main/Example%20of%20a%20closed%20circuit.png)
 
-* Touching two objects connected to it at the same time.
+* Touching two objects connected to Playtron at the same time.
 
  <img src="https://github.com/bearodri/Playtron/blob/main/Playtroncrcuit.png" width="500" height="300">
 
