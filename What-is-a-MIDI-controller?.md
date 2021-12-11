@@ -34,4 +34,4 @@ To learn how to use our online synth collection [click here.](https://github.com
 
 # What's next?
 * [What is Playtron?](https://github.com/bearodri/Playtron/wiki/What-is-Playtron%3F)
-* How does Playtron work?
+* [How does Playtron work?](https://github.com/bearodri/Playtron/wiki/How-does-Playtron-work%3F)
