@@ -4,7 +4,7 @@ Playtron is a [MIDI controller](https://github.com/bearodri/Playtron/wiki/What-i
 
 # What is conductivity?
 
-Conductivity is a material's ability to carry an electrical current.
+Conductivity is a material's ability to carry a electrical current.
 
 The human body itself is a conductor of electricity.
 
