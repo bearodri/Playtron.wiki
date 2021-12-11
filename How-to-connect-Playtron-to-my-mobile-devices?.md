@@ -29,6 +29,14 @@ And these are the paying apps we recommend:
 * [Koala Sampler](https://www.koalasampler.com/) (iOs & Android)
 * [Minimoog Model D](https://apps.apple.com/us/app/minimoog-model-d/id1339418001?ls=1) (iOs)
 
+# Video tutorial: Start recording with mobile app Koala Sampler
+
+<div> 
+	<a href="https://www.youtube.com/watch?v=VQpSl1kUF5U"> 
+		<img src="https://img.youtube.com/vi/VQpSl1kUF5U/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
 
 
 
