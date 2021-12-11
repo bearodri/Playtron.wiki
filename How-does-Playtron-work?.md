@@ -43,8 +43,7 @@ You can create a closed electrical circuit with Playtron by:
 
 * **Fruits**, **vegetables** and **organic matter**. Please note: they do not all conduct electricity the same way. Be aware of some fruits covered by wax in supermarkets, like apples! Wax reduces conductivity.
 
-* Some **metals**: cutlery, cooking pans, metallic cloth hangers, metallic boxes, tools, etc. Here's an example using cans:
-
+* Some **metals**: cutlery, cooking pans, metallic cloth hangers, metallic boxes, tools, etc. 
 * **Liquids**: water, coffee, etc.
 
 * **Human skin**
