@@ -60,3 +60,10 @@ You can create a closed electrical circuit with Playtron by:
 <br />
 
 You can find more live performances in the [Playtronica Youtube channel.](https://www.youtube.com/channel/UCQbPfbsfg1Qn0rYUodylyZg)
+
+# What's next?
+
+* [What is Playtron?](https://github.com/bearodri/Playtron/wiki/What-is-Playtron%3F)
+* [How to connect Playtron to my mobile devices?](https://github.com/bearodri/Playtron/wiki/How-to-connect-Playtron-to-my-mobile-devices%3F)
+* [How to use Playtron to Garage Band?](https://github.com/bearodri/Playtron/wiki/How-to-use-Playtron-with-Garage-Band%3F)
+* [How to use the play.playtronica.com sampler?](https://github.com/bearodri/Playtron/wiki/How-to-use-the-play.playtronica.com-sampler%3F)
