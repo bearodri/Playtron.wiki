@@ -14,15 +14,31 @@ The human body itself is a conductor of electricity!
 
 # What does a closed circuit look like?
 
-For a light bulb to light up it needs to be connected to the battery and form a closed electrical circuit.
+In an electrical circuit there's a positive and a negative end. 
+
+For a light bulb to light up it needs to be connected to the battery in both ends. 
+
+This forms what we call a closed electrical circuit: 
 
 ![Closed circuit](https://github.com/bearodri/Playtron/blob/main/battery.png)
 
-You can create a closed circuit with Playtron by staying connected to it with a cable and touch another material or object. You can also touch two objects at the same time.
+# How to create a closed circuit with Playtron?
+
+With Playtron, the 16 inputs are positive, and the two “ground” pins are negative.
+
+<img src="https://github.com/bearodri/Playtron/blob/main/playtron_grounds.jpeg" width="500" height="300">
+
+You can create a closed electrical circuit with Playtron by staying connected to it with a cable and touch another material or object, which is itself connected to it with another cable. 
 
 Here's an example of what a closed circuit between two people, Playtron and some objects would look like:
 
-![Example Graphic](https://github.com/bearodri/Playtron/blob/main/Example%20of%20a%20closed%20circuit.png) <img src="https://github.com/bearodri/Playtron/blob/main/Example%20Reality.png" width="500" height="300">
+![Example Graphic](https://github.com/bearodri/Playtron/blob/main/Example%20of%20a%20closed%20circuit.png)
+
+You can create a closed circuit with Playtron by staying connected to it with a cable and touch another material or object. 
+
+You can also touch two objects at the same time.
+
+ <img src="https://github.com/bearodri/Playtron/blob/main/Playtroncrcuit.png" width="500" height="300">
 
 # What objects can I use to create music with Playtron?
 
@@ -34,9 +50,7 @@ Here's an example of what a closed circuit between two people, Playtron and some
 
 * **Human skin**
 
-* **Plants**
-
-And more..
+* **Plants** and more..
 
 ## Live performance using Playtron
 
@@ -47,3 +61,4 @@ And more..
 </div>
 <br />
 
+You can find more live perfomances in the [Playtronica Youtube channel.](https://www.youtube.com/channel/UCQbPfbsfg1Qn0rYUodylyZg)
