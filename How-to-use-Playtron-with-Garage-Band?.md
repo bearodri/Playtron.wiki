@@ -1,10 +1,10 @@
 # Overview
 
-Playtron can be used as a [MIDI Controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F) - MIDI: Musical Instrument Digital Interface - which can be connected to musical software or using online synthesizers. 
+Playtron can be used as a [MIDI Controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F) which can be connected to musical software or using online synthesizers. 
 
-Garage Band is a free software and app that works only on MacOS and iOS devices. If you don't have it installed download it [here.](https://www.apple.com/mac/garageband/)
+Garage Band is a free software and app that works only on MacOS and iOS devices. 
 
-Here you will learn how to connect Playtron to Garage Band.
+Here you will learn how to connect Playtron to Garage Band. If you don't have it installed download it [here.](https://www.apple.com/mac/garageband/)
 
 # Prerequisites
 
