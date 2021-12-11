@@ -4,7 +4,7 @@ Playtron is a [MIDI controller](https://github.com/bearodri/Playtron/wiki/What-i
 
 # What is conductivity?
 
-Electrical conductivity is a material's ability to carry an electrical current.
+Conductivity is a material's ability to carry an electrical current.
 
 The human body itself is a conductor of electricity.
 
@@ -15,15 +15,13 @@ To start making music with Playtron you will need to create a closed circuit usi
 Closed circuit means a complete electrical connection around which current flows or circulates.
 This results in an output energy, i.e. sound. 
 
-In an circuit there's a positive and a negative end. 
-
 Here's an example:
 
-For a light bulb to light up it needs to be connected to the battery in both ends. 
+For a light bulb to light up it needs to be connected to the battery in both ends. In an circuit there's a positive and a negative end. 
 
 ![Closed circuit](https://github.com/bearodri/Playtron/blob/main/battery.png)
 
-**Important:** the 16 inputs in Playtron are positive and the two “ground” pins are negative.
+**Important:** the 16 inputs in Playtron are positive and the two pins marked below are negative.
 
 <img src="https://github.com/bearodri/Playtron/blob/main/playtron_grounds.jpeg" width="400" height="200">
 
