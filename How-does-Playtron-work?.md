@@ -1,12 +1,10 @@
 # Overview
 
-Playtron is a [MIDI controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F#what-is-a-midi-controller) that uses conductivity to create sound. 
+Playtron is a [MIDI controller](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F#what-is-a-midi-controller) that uses conductivity to create sound. You can learn more about MIDI [here.](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F#what-is-midi)
 
 To start making music with Playtron you will need to create a closed circuit. A closed electric circuit results in an output energy, i.e. sound. 
 
 You create a harmless electric circuit by connecting one cable to yourself and another to a conductive object or material. 
-
-You can learn more about MIDI [here.](https://github.com/bearodri/Playtron/wiki/What-is-a-MIDI-controller%3F#what-is-midi)
 
 # What is conductivity?
 
