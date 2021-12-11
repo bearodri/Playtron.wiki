@@ -10,7 +10,7 @@ The human body itself is a conductor of electricity.
 
 # How does Playtron create sound?
 
-To start making music with Playtron you will need to create a closed circuit. 
+To start making music with Playtron you will need to create a closed circuit using conductive materials or objects.
 
 Closed circuit means a complete electrical connection around which current flows or circulates.
 This results in an output energy, i.e. sound. 
